@@ -164,6 +164,11 @@ h1 span {
 
 }
 
+
+#cadeadoAberto{
+    display: none;
+}
+
 .cadeado{
 
     display: inline-block;

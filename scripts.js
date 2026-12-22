@@ -15,7 +15,7 @@ function enviar (){
         mensagem.style.color = "#22ff88"
 
     } else {
-        mensagem.textContent = "Senha Incorreta ! tente Novamente"
+        mensagem.textContent = "Senha Incorreta !"
         mensagem.style.color = "#ff4444"
     }
 }

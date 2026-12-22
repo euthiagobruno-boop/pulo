@@ -1,14 +1,42 @@
 body {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     /* deixa tudo no bady centralizado*/
     align-items: center;
     /*alinha os itens no centro*/
     height: 100vh;
     margin: 0;
-    background-color: #333;
     font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(
+        135deg, 
+        #0f0c29,
+        #302b63,
+        #0202a3  
+        
+);
+
+background-size: 200% 200%;
+animation: degrade 4s ease infinite;
+
 }
+@keyframes degrade {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+
+
+
+
+
 .campo{
     display: flex; gap: 17px;
     justify-content: center;
@@ -17,8 +45,11 @@ body {
 
 button{
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
+    color: white;
+    border: none;
     background-color: #6c5cff;
     border-radius: 10px;
     margin-left: 50px;
@@ -28,7 +59,16 @@ button{
     font-size: 20px;
     text-align: center;
     font-weight: 700;
+    cursor: pointer;
 
+}
+
+.mensagem{
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 button:hover{
@@ -38,7 +78,8 @@ button:hover{
 }
 input:focus{
 outline: none;
-box-sizing: 0 0 15px #0066ff;
+box-shadow: 0 0 15px #0066ff;
+border-color: #6c5cff;
 
 }
 
@@ -53,10 +94,16 @@ input{
     border-bottom: 4px solid #cfc8ba;
     background: none;
     outline: none;
+    color: white;
+    font-weight: 700;
 
 }
 
-input:focus{border-color: #6c5cff;}
+input:focus{
+    border-color: #6c5cff;
+
+
+}
 
 h1 {
     display: flex;
@@ -71,17 +118,24 @@ h1 span {
     /*alinha os intens em linha horizontal*/
     animation: pulo 2s ease-in infinite;
     text-shadow: 0 0 15px currentColor;
+
 }
 
 .cadeado{
 
     display: inline-block;
-    animation: balanco 1s ease-in-out;
-    infinite;
+    animation: pulo 2s ease-in infinite,
+    balanco 1s ease-in-out
+     infinite;
+    
 }
 
 .cadeado:nth-child(7) {
     animation-delay: 0.2s;
+}
+
+.cadeado:nth-child(8) {
+    animation-delay: 0.3s;
 }
 
 @keyframes balanco {

@@ -1,0 +1,142 @@
+body {
+    display: flex;
+    justify-content: center;
+    /* deixa tudo no bady centralizado*/
+    align-items: center;
+    /*alinha os itens no centro*/
+    height: 100vh;
+    margin: 0;
+    background-color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.campo{
+    display: flex; gap: 17px;
+    justify-content: center;
+    margin-left: 50px;
+}
+
+button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #6c5cff;
+    border-radius: 10px;
+    margin-left: 50px;
+    margin-top: 70px;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    text-align: center;
+    font-weight: 700;
+
+}
+
+button:hover{
+
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #0066ff;
+}
+input:focus{
+outline: none;
+box-sizing: 0 0 15px #0066ff;
+
+}
+
+
+
+
+input{
+    width: 64px; height: 80px;
+    text-align: center;
+    font-size: 34px;
+    border: 0;
+    border-bottom: 4px solid #cfc8ba;
+    background: none;
+    outline: none;
+
+}
+
+input:focus{border-color: #6c5cff;}
+
+h1 {
+    display: flex;
+    color: white;
+    font-size: 50px;
+    /*tamanho da fonte*/
+    letter-spacing: 5px;
+}
+
+h1 span {
+    display: inline-block;
+    /*alinha os intens em linha horizontal*/
+    animation: pulo 2s ease-in infinite;
+    text-shadow: 0 0 15px currentColor;
+}
+
+.cadeado{
+
+    display: inline-block;
+    animation: balanco 1s ease-in-out;
+    infinite;
+}
+
+.cadeado:nth-child(7) {
+    animation-delay: 0.2s;
+}
+
+@keyframes balanco {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(15deg);
+    }
+
+}
+
+
+
+h1 span:nth-child(2) {
+    animation-delay: 0.1s;
+    color: aqua;
+
+}
+h1 span:nth-child(3) {
+    animation-delay: 0.2s;
+    color: aquamarine;
+
+}
+h1 span:nth-child(4) {
+    animation-delay: 0.3s;
+    color: blue;
+
+}
+h1 span:nth-child(5) {
+    animation-delay: 0.4s;
+    color: blueviolet;
+}
+h1 span:nth-child(6) {
+    animation-delay: 0.5s;
+    color: #b30606;
+}
+h1 span:nth-child(7) {
+    animation-delay: 0.6s;
+}
+    @keyframes pulo {
+
+        0%, 100% {
+            transform: translateY(0);
+        }
+
+        25% {
+            transform: translateY(10px);
+        }
+        50% {
+            transform: translateX(25px);
+        }
+        75% {
+            transform: translateX(10px);
+        }
+        
+    }

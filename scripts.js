@@ -1,8 +1,11 @@
 
-const valores = document.querySelectorAll(".campo input")
+    const valores = document.querySelectorAll(".campo input")
     const mensagem = document.getElementById("mensagem")
     const fechado = document.getElementById("cadeadoFechado")
     const aberto = document.getElementById("cadeadoAberto")
+    const contador =document.getElementById("contador")
+
+    let erros = Number(localStorage.getItem("erros")) || 0;
 
 
 
@@ -24,11 +27,24 @@ function enviar() {
         fechado.style.display = "none"
         aberto.style.display = "inline"
 
+erros = 0;
+localStorage.setItem("erros" , erros)
+contador.textContent = ""
+
+
+        setTimeout(() =>{
+            window.location.href= "bemvindo.html";
+        }, 1200);
+
     } else {
         mensagem.textContent = "Senha Incorreta !"
         mensagem.style.color = "#ff4444"
         fechado.style.display = "inline"
         aberto.style.display = "none"
+
+        erros++;
+            localStorage.setItem("erros", erros);
+            contador.textContent= "voce errou a senha: " + erros + " vezes";
     };
 }
    

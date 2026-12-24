@@ -248,3 +248,29 @@ h1 span:nth-child(7) {
         }
         
     }
+
+
+
+    @media (max-wigth: 600px){
+        body{
+            padding: 20px;
+        }
+        h1{
+            font-size: 30px;
+            letter-spacing: 2px;
+            flex-wrap: wrap;
+        }
+        .campo{
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        input{
+            width: 100%;
+            height: 60px;
+            font-size: 26px;
+        }
+        button{
+            width: 100%;
+            margin-top: 40px;
+        }
+    }
